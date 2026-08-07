@@ -1,0 +1,116 @@
+/*ESTILOS GENERALES*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#570b0b,#0f1185);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/*TARJETA*/
+
+.login{
+    width:400px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.login h2{
+    text-align:center;
+    color:#910b0b;
+    margin-bottom:25px;
+}
+
+/*FORMULARIO*/
+
+.login label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+.login input{
+    width:100%;
+    padding:12px;
+    border:1px solid #110349;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+}
+
+.login input:focus{
+    border:2px solid #910b91;
+}
+
+/*BOTÓN*/
+
+.login button{
+    width:100%;
+    margin-top:25px;
+    padding:12px;
+    background:#2b0209;
+    color:rgb(240, 240, 245);
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login button:hover{
+    background:#7cccda;
+    color:rgb(8, 2, 58);
+
+}
+
+/*ENLACES*/
+
+.enlace{
+    text-align:center;
+    margin-top:20px;
+}
+
+.enlace a{
+    color:#420444;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.enlace a:hover{
+    text-decoration:underline;
+}
+/*BOTÓN REGRESAR AL INICIO*/
+
+.inicio{
+    text-align:center;
+    margin-top:20px;
+  
+}
+
+.inicio a{
+    display:inline-block;
+    color:#eceeec;
+    background:#2b0209;
+    text-decoration:none;
+    font-weight:bold;
+    padding:10px 15px;
+   
+    border-radius:10px;
+    transition:.3s;
+}
+
+.inicio a:hover{
+    background:#7cccda;
+    color:rgb(8, 2, 58);
+}
